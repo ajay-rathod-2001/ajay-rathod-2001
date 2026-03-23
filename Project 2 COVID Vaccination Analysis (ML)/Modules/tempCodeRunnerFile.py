@@ -1,0 +1,1 @@
+sheet.cell(row=start_row+i,column=7, value =next_date)
